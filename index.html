@@ -1,0 +1,1414 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Wedding Invitation – Pawan Arora & Aarti Sharma</title>
+  <meta name="description" content="You are warmly invited to celebrate the wedding of Pawan Arora and Aarti Sharma." />
+  
+  <style>
+    @import url('https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@300;400;500;600;700&family=Cinzel:wght@400;500;600;700&family=Playfair+Display:wght@400;500;600;700;800;900&family=Great+Vibes&family=Philosopher:wght@400;700&display=swap');
+
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+    }
+
+    :root {
+      --navy-blue: #1a2238;
+      --dark-blue: #0f1626;
+      --cream: #f4e8d0;
+      --gold: #d4af37;
+      --light-gold: #e8d5a0;
+      --bronze: #c9a961;
+      --deep-gold: #b8941f;
+      --accent-maroon: #8b3a3a;
+    }
+
+    /* Mobile-first base font size */
+    html {
+      font-size: 14px;
+      scroll-behavior: smooth;
+    }
+
+    @media (min-width: 480px) {
+      html {
+        font-size: 15px;
+      }
+    }
+
+    @media (min-width: 768px) {
+      html {
+        font-size: 16px;
+      }
+    }
+
+    body {
+      font-family: 'Cormorant Garamond', serif;
+      background: linear-gradient(135deg, #0a0e1a 0%, #1a2238 50%, #2a3550 100%);
+      min-height: 100vh;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      padding: 0.5rem;
+      position: relative;
+      overflow-x: hidden;
+    }
+
+    @media (min-width: 768px) {
+      body {
+        padding: 2rem 1rem;
+      }
+    }
+
+    /* Floating particles animation */
+    body::before,
+    body::after {
+      content: '';
+      position: fixed;
+      width: 100px;
+      height: 100px;
+      border-radius: 50%;
+      background: radial-gradient(circle, rgba(212, 175, 55, 0.15), transparent);
+      animation: float 8s ease-in-out infinite;
+      pointer-events: none;
+      z-index: 0;
+    }
+
+    body::before {
+      top: 10%;
+      left: -50px;
+      animation-delay: 0s;
+    }
+
+    body::after {
+      bottom: 20%;
+      right: -50px;
+      animation-delay: 4s;
+    }
+
+    @keyframes float {
+      0%, 100% {
+        transform: translateY(0) scale(1);
+        opacity: 0.3;
+      }
+      50% {
+        transform: translateY(-30px) scale(1.1);
+        opacity: 0.6;
+      }
+    }
+
+    .invitation-card {
+      max-width: 800px;
+      width: 100%;
+      background: linear-gradient(135deg, var(--navy-blue) 0%, #1f2d4d 100%);
+      border-radius: 12px;
+      box-shadow: 
+        0 20px 60px rgba(0, 0, 0, 0.6),
+        0 0 0 1px rgba(212, 175, 55, 0.3);
+      position: relative;
+      z-index: 1;
+      overflow: hidden;
+      animation: cardEntrance 0.8s ease-out;
+    }
+
+    @keyframes cardEntrance {
+      from {
+        opacity: 0;
+        transform: translateY(30px) scale(0.95);
+      }
+      to {
+        opacity: 1;
+        transform: translateY(0) scale(1);
+      }
+    }
+
+    @media (min-width: 768px) {
+      .invitation-card {
+        box-shadow: 
+          0 30px 80px rgba(0, 0, 0, 0.7),
+          0 0 0 1px rgba(212, 175, 55, 0.4);
+      }
+    }
+
+    /* Content container with padding */
+    .border-frame {
+      margin: 0.75rem;
+      padding: 1.5rem 1rem;
+      position: relative;
+    }
+
+    @media (min-width: 480px) {
+      .border-frame {
+        margin: 1rem;
+        padding: 2rem 1.5rem;
+      }
+    }
+
+    @media (min-width: 768px) {
+      .border-frame {
+        margin: 1.5rem;
+        padding: 3rem 2.5rem;
+      }
+    }
+
+    /* Header section with damask background */
+    .header-section {
+      background-image: url('https://www.transparenttextures.com/patterns/arabesque.png');
+      background-size: 200px;
+      background-color: rgba(26, 34, 56, 0.5);
+      border-radius: 8px;
+      padding: 2rem 1.25rem;
+      margin-bottom: 2rem;
+      position: relative;
+      box-shadow: 0 10px 30px rgba(0, 0, 0, 0.3);
+      animation: fadeInUp 0.8s ease-out 0.2s both;
+    }
+
+    @keyframes fadeInUp {
+      from {
+        opacity: 0;
+        transform: translateY(20px);
+      }
+      to {
+        opacity: 1;
+        transform: translateY(0);
+      }
+    }
+
+    @media (min-width: 768px) {
+      .header-section {
+        padding: 3rem 2.5rem;
+      }
+    }
+
+    /* Om symbol with pulse effect */
+    .om-symbol {
+      text-align: center;
+      font-size: 2.5rem;
+      color: var(--gold);
+      margin-bottom: 1.5rem;
+      text-shadow: 
+        0 0 20px rgba(212, 175, 55, 0.5),
+        0 0 40px rgba(212, 175, 55, 0.3);
+      font-family: 'Philosopher', serif;
+      animation: pulse 3s ease-in-out infinite;
+    }
+
+    @keyframes pulse {
+      0%, 100% {
+        transform: scale(1);
+        opacity: 1;
+      }
+      50% {
+        transform: scale(1.05);
+        opacity: 0.9;
+      }
+    }
+
+    @media (min-width: 480px) {
+      .om-symbol {
+        font-size: 3rem;
+      }
+    }
+
+    @media (min-width: 768px) {
+      .om-symbol {
+        font-size: 3.5rem;
+      }
+    }
+
+    /* Venue section */
+    .venue-section {
+      text-align: center;
+      margin-bottom: 1.5rem;
+      padding-bottom: 1.25rem;
+      border-bottom: 1px solid rgba(212, 175, 55, 0.3);
+      animation: fadeIn 1s ease-out 0.4s both;
+    }
+
+    @keyframes fadeIn {
+      from {
+        opacity: 0;
+      }
+      to {
+        opacity: 1;
+      }
+    }
+
+    @media (min-width: 768px) {
+      .venue-section {
+        margin-bottom: 2rem;
+        padding-bottom: 1.5rem;
+      }
+    }
+
+    .venue-label {
+      font-family: 'Cinzel', serif;
+      font-size: 0.85rem;
+      letter-spacing: 0.3em;
+      text-transform: uppercase;
+      color: var(--light-gold);
+      margin-bottom: 0.5rem;
+      font-weight: 500;
+    }
+
+    @media (min-width: 768px) {
+      .venue-label {
+        font-size: 0.9rem;
+      }
+    }
+
+    .venue-address {
+      font-size: 1rem;
+      color: var(--cream);
+      line-height: 1.8;
+      opacity: 0.95;
+    }
+
+    @media (min-width: 768px) {
+      .venue-address {
+        font-size: 1.05rem;
+      }
+    }
+
+    /* Invitation text */
+    .invitation-header {
+      text-align: center;
+      margin-bottom: 2rem;
+      animation: fadeInUp 1s ease-out 0.6s both;
+    }
+
+    .invitation-text {
+      font-family: 'Cinzel', serif;
+      font-size: 0.85rem;
+      letter-spacing: 0.2em;
+      text-transform: uppercase;
+      color: var(--cream);
+      margin-bottom: 0.5rem;
+      opacity: 0.9;
+    }
+
+    .invitation-message {
+      font-size: 1.1rem;
+      color: var(--light-gold);
+      font-style: italic;
+      letter-spacing: 0.05em;
+    }
+
+    /* Names section with shimmer effect */
+    .names-section {
+      text-align: center;
+      margin: 2rem 0;
+      position: relative;
+      animation: fadeInUp 1s ease-out 0.8s both;
+    }
+
+    @media (min-width: 768px) {
+      .names-section {
+        margin: 3rem 0;
+      }
+    }
+
+    .bride-groom-name {
+      font-family: 'Great Vibes', cursive;
+      font-size: 2.5rem;
+      background: linear-gradient(
+        135deg, 
+        var(--gold) 0%, 
+        var(--light-gold) 25%,
+        var(--gold) 50%,
+        var(--light-gold) 75%,
+        var(--gold) 100%
+      );
+      background-size: 200% 100%;
+      -webkit-background-clip: text;
+      -webkit-text-fill-color: transparent;
+      background-clip: text;
+      line-height: 1.3;
+      margin-bottom: 0.5rem;
+      filter: drop-shadow(0 0 15px rgba(212, 175, 55, 0.4));
+      animation: shimmer 3s ease-in-out infinite;
+    }
+
+    @keyframes shimmer {
+      0%, 100% {
+        background-position: 0% 50%;
+      }
+      50% {
+        background-position: 100% 50%;
+      }
+    }
+
+    @media (min-width: 480px) {
+      .bride-groom-name {
+        font-size: 3rem;
+      }
+    }
+
+    @media (min-width: 768px) {
+      .bride-groom-name {
+        font-size: 4rem;
+      }
+    }
+
+    .ampersand {
+      font-family: 'Playfair Display', serif;
+      font-size: 2rem;
+      color: var(--bronze);
+      margin: 0.75rem 0;
+      display: block;
+      font-style: italic;
+      animation: rotate 4s ease-in-out infinite;
+    }
+
+    @keyframes rotate {
+      0%, 100% {
+        transform: rotate(0deg);
+      }
+      50% {
+        transform: rotate(5deg);
+      }
+    }
+
+    @media (min-width: 480px) {
+      .ampersand {
+        font-size: 2.5rem;
+      }
+    }
+
+    @media (min-width: 768px) {
+      .ampersand {
+        font-size: 3rem;
+      }
+    }
+
+    /* Divider with expansion effect */
+    .decorative-divider {
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      gap: 1rem;
+      margin: 2rem 0;
+      animation: fadeIn 1s ease-out 1s both;
+    }
+
+    .divider-line {
+      width: 60px;
+      height: 1px;
+      background: linear-gradient(to right, transparent, var(--gold), transparent);
+      animation: expandLine 2s ease-in-out infinite;
+    }
+
+    @keyframes expandLine {
+      0%, 100% {
+        width: 60px;
+        opacity: 0.7;
+      }
+      50% {
+        width: 80px;
+        opacity: 1;
+      }
+    }
+
+    .divider-ornament {
+      color: var(--gold);
+      font-size: 1.2rem;
+      animation: sparkle 2s ease-in-out infinite;
+    }
+
+    @keyframes sparkle {
+      0%, 100% {
+        transform: scale(1) rotate(0deg);
+        opacity: 0.8;
+      }
+      50% {
+        transform: scale(1.2) rotate(180deg);
+        opacity: 1;
+      }
+    }
+
+    /* Request section */
+    .request-section {
+      text-align: center;
+      margin: 2rem 0;
+      padding: 1.5rem 1rem;
+      background: rgba(212, 175, 55, 0.05);
+      border-top: 1px solid rgba(212, 175, 55, 0.3);
+      border-bottom: 1px solid rgba(212, 175, 55, 0.3);
+      animation: fadeInUp 1s ease-out 1.2s both;
+    }
+
+    @media (min-width: 768px) {
+      .request-section {
+        margin: 2.5rem 0;
+        padding: 2rem 1rem;
+      }
+    }
+
+    .request-text {
+      font-size: 1rem;
+      color: var(--cream);
+      line-height: 1.8;
+      opacity: 0.95;
+    }
+
+    @media (min-width: 768px) {
+      .request-text {
+        font-size: 1.05rem;
+      }
+    }
+
+    /* EVENTS PARENT SECTION */
+    .events-section {
+      background-image: url('https://www.transparenttextures.com/patterns/arabesque.png');
+      background-size: 200px;
+      background-color: rgba(26, 34, 56, 0.3);
+      border-radius: 8px;
+      padding: 2rem 1.25rem;
+      margin: 2rem 0;
+      position: relative;
+      box-shadow: 0 10px 30px rgba(0, 0, 0, 0.3);
+      animation: fadeInUp 1s ease-out 1.4s both;
+    }
+
+    @media (min-width: 768px) {
+      .events-section {
+        padding: 3rem 2rem;
+        margin: 3rem 0;
+      }
+    }
+
+    .section-header {
+      text-align: center;
+      margin-bottom: 2rem;
+      position: relative;
+      z-index: 1;
+    }
+
+    .section-label {
+      font-family: 'Cinzel', serif;
+      font-size: 0.85rem;
+      letter-spacing: 0.3em;
+      text-transform: uppercase;
+      color: var(--light-gold);
+      margin-bottom: 0.5rem;
+      opacity: 0.9;
+    }
+
+    @media (min-width: 768px) {
+      .section-label {
+        font-size: 0.9rem;
+      }
+    }
+
+    .section-title {
+      font-family: 'Playfair Display', serif;
+      font-size: 2rem;
+      color: var(--gold);
+      margin-bottom: 1rem;
+      font-weight: 700;
+    }
+
+    @media (min-width: 768px) {
+      .section-title {
+        font-size: 2.5rem;
+      }
+    }
+
+    .section-divider {
+      margin-top: 1.5rem;
+      color: var(--gold);
+      font-size: 1.5rem;
+      animation: sparkle 2s ease-in-out infinite;
+    }
+
+    /* Event details */
+    .event-details {
+      display: grid;
+      gap: 1.5rem;
+      position: relative;
+      z-index: 1;
+    }
+
+    @media (min-width: 768px) {
+      .event-details {
+        gap: 2rem;
+      }
+    }
+
+    /* Staggered animation for event items */
+    .event-item {
+      text-align: center;
+      padding: 1.75rem 1.25rem;
+      background: rgba(26, 34, 56, 0.8);
+      border-radius: 8px;
+      border: 1px solid rgba(212, 175, 55, 0.3);
+      position: relative;
+      overflow: hidden;
+      box-shadow: 0 10px 25px rgba(0, 0, 0, 0.3);
+      backdrop-filter: blur(5px);
+      opacity: 0;
+      animation: slideInLeft 0.6s ease-out forwards;
+      transform: translateX(-20px);
+      transition: transform 0.3s ease, box-shadow 0.3s ease;
+    }
+
+    @keyframes slideInLeft {
+      to {
+        opacity: 1;
+        transform: translateX(0);
+      }
+    }
+
+    .event-item:nth-child(1) { animation-delay: 1.6s; }
+    .event-item:nth-child(2) { animation-delay: 1.8s; }
+    .event-item:nth-child(3) { animation-delay: 2s; }
+    .event-item:nth-child(4) { animation-delay: 2.2s; }
+
+    /* Touch feedback for mobile */
+    .event-item:active {
+      transform: scale(0.98);
+      box-shadow: 0 5px 15px rgba(0, 0, 0, 0.4);
+    }
+
+    @media (min-width: 768px) {
+      .event-item {
+        padding: 2.25rem 2rem;
+      }
+      
+      .event-item:hover {
+        transform: translateY(-5px);
+        box-shadow: 0 15px 35px rgba(212, 175, 55, 0.2);
+        border-color: var(--gold);
+      }
+    }
+
+    .event-item::before {
+      content: "";
+      position: absolute;
+      top: 0;
+      left: 0;
+      right: 0;
+      height: 2px;
+      background: linear-gradient(to right, var(--gold), var(--light-gold), var(--gold));
+    }
+
+    /* Animated gradient on event tag */
+    .event-tag {
+      display: inline-block;
+      font-family: 'Cinzel', serif;
+      font-size: 0.75rem;
+      letter-spacing: 0.25em;
+      text-transform: uppercase;
+      color: var(--gold);
+      border: 1px solid var(--gold);
+      padding: 0.4rem 1.2rem;
+      border-radius: 20px;
+      margin-bottom: 1rem;
+      background: rgba(26, 34, 56, 0.7);
+      backdrop-filter: blur(5px);
+      position: relative;
+      overflow: hidden;
+    }
+
+    .event-tag::before {
+      content: '';
+      position: absolute;
+      top: 0;
+      left: -100%;
+      width: 100%;
+      height: 100%;
+      background: linear-gradient(90deg, transparent, rgba(212, 175, 55, 0.3), transparent);
+      animation: slideRight 2s ease-in-out infinite;
+    }
+
+    @keyframes slideRight {
+      to {
+        left: 100%;
+      }
+    }
+
+    .event-name {
+      font-family: 'Playfair Display', serif;
+      font-size: 1.4rem;
+      color: var(--light-gold);
+      margin-bottom: 0.8rem;
+      font-weight: 600;
+    }
+
+    @media (min-width: 480px) {
+      .event-name {
+        font-size: 1.55rem;
+      }
+    }
+
+    @media (min-width: 768px) {
+      .event-name {
+        font-size: 1.8rem;
+      }
+    }
+
+    .event-date {
+      font-size: 1rem;
+      color: var(--bronze);
+      margin-bottom: 1rem;
+      font-weight: 600;
+    }
+
+    @media (min-width: 768px) {
+      .event-date {
+        font-size: 1.1rem;
+      }
+    }
+
+    .event-description {
+      font-size: 0.95rem;
+      color: var(--cream);
+      line-height: 1.7;
+      opacity: 0.95;
+      margin-bottom: 1rem;
+      background: rgba(26, 34, 56, 0.5);
+      padding: 1rem;
+      border-radius: 4px;
+      backdrop-filter: blur(3px);
+    }
+
+    @media (min-width: 768px) {
+      .event-description {
+        font-size: 1rem;
+      }
+    }
+
+    .event-location {
+      font-size: 0.9rem;
+      color: var(--cream);
+      line-height: 1.6;
+      opacity: 0.9;
+      padding-top: 1rem;
+      border-top: 1px dashed rgba(212, 175, 55, 0.3);
+    }
+
+    .location-label {
+      color: var(--gold);
+      font-weight: 600;
+    }
+
+    /* LOCATION PARENT SECTION */
+    .location-section {
+      background-image: url('https://www.transparenttextures.com/patterns/arabesque.png');
+      background-size: 200px;
+      background-color: rgba(26, 34, 56, 0.3);
+      border-radius: 8px;
+      padding: 2rem 1.25rem;
+      margin: 2.5rem 0;
+      position: relative;
+      box-shadow: 0 10px 30px rgba(0, 0, 0, 0.3);
+      border-top: 2px solid rgba(212, 175, 55, 0.3);
+      animation: fadeInUp 1s ease-out 2.4s both;
+    }
+
+    @media (min-width: 768px) {
+      .location-section {
+        padding: 3rem 2rem;
+      }
+    }
+
+    .venue-group {
+      margin-bottom: 2.5rem;
+      position: relative;
+      z-index: 1;
+    }
+
+    .venue-group:last-child {
+      margin-bottom: 0;
+    }
+
+    .venue-group-title {
+      text-align: center;
+      font-family: 'Great Vibes', cursive;
+      font-size: 1.75rem;
+      margin-bottom: 1.5rem;
+      background: linear-gradient(135deg, var(--gold), var(--light-gold));
+      -webkit-background-clip: text;
+      -webkit-text-fill-color: transparent;
+      background-clip: text;
+    }
+
+    @media (min-width: 768px) {
+      .venue-group-title {
+        font-size: 2rem;
+      }
+    }
+
+    .location-grid {
+      display: grid;
+      gap: 1.5rem;
+      margin-bottom: 2rem;
+    }
+
+    @media (min-width: 768px) {
+      .location-grid {
+        grid-template-columns: 1fr 1fr;
+        gap: 2rem;
+      }
+    }
+
+    .location-card {
+      background: rgba(26, 34, 56, 0.8);
+      border: 1px solid rgba(212, 175, 55, 0.3);
+      border-radius: 8px;
+      padding: 1.5rem;
+      text-align: center;
+      position: relative;
+      overflow: hidden;
+      box-shadow: 0 10px 25px rgba(0, 0, 0, 0.3);
+      backdrop-filter: blur(5px);
+      transition: transform 0.3s ease;
+    }
+
+    .location-card:active {
+      transform: scale(0.98);
+    }
+
+    @media (min-width: 768px) {
+      .location-card:hover {
+        transform: translateY(-5px);
+        box-shadow: 0 15px 35px rgba(212, 175, 55, 0.2);
+      }
+    }
+
+    .location-card::before {
+      content: "";
+      position: absolute;
+      top: 0;
+      left: 0;
+      right: 0;
+      height: 2px;
+      background: linear-gradient(to right, var(--gold), var(--light-gold), var(--gold));
+    }
+
+    .location-card h3 {
+      font-family: 'Playfair Display', serif;
+      font-size: 1.3rem;
+      color: var(--light-gold);
+      margin-bottom: 1rem;
+      font-weight: 600;
+    }
+
+    @media (min-width: 768px) {
+      .location-card h3 {
+        font-size: 1.5rem;
+      }
+    }
+
+    .location-card p {
+      font-size: 0.95rem;
+      color: var(--cream);
+      line-height: 1.7;
+      opacity: 0.95;
+      background: rgba(26, 34, 56, 0.5);
+      padding: 1rem;
+      border-radius: 4px;
+      backdrop-filter: blur(3px);
+    }
+
+    @media (min-width: 768px) {
+      .location-card p {
+        font-size: 1rem;
+      }
+    }
+
+    .map-frame {
+      border-radius: 8px;
+      overflow: hidden;
+      border: 1px solid rgba(212, 175, 55, 0.3);
+      background: rgba(212, 175, 55, 0.05);
+      height: 300px;
+      position: relative;
+      box-shadow: 0 10px 25px rgba(0, 0, 0, 0.3);
+    }
+
+    @media (min-width: 768px) {
+      .map-frame {
+        height: 100%;
+        min-height: 350px;
+      }
+    }
+
+    .map-frame iframe {
+      width: 100%;
+      height: 100%;
+      border: none;
+      filter: grayscale(0.2) brightness(0.95);
+    }
+
+    /* RSVP PARENT SECTION */
+    .rsvp-section {
+      background-image: url('https://www.transparenttextures.com/patterns/arabesque.png');
+      background-size: 200px;
+      background-color: rgba(26, 34, 56, 0.3);
+      border-radius: 8px;
+      padding: 2rem 1.25rem;
+      margin-top: 2.5rem;
+      position: relative;
+      border: 2px solid rgba(212, 175, 55, 0.3);
+      box-shadow: 0 10px 30px rgba(0, 0, 0, 0.3);
+      animation: fadeInUp 1s ease-out 2.6s both;
+    }
+
+    @media (min-width: 768px) {
+      .rsvp-section {
+        margin-top: 3rem;
+        padding: 3rem 2rem;
+      }
+    }
+
+    .rsvp-content {
+      text-align: center;
+      position: relative;
+      z-index: 1;
+    }
+
+    .rsvp-title {
+      font-family: 'Great Vibes', cursive;
+      font-size: 2rem;
+      background: linear-gradient(135deg, var(--gold), var(--light-gold));
+      -webkit-background-clip: text;
+      -webkit-text-fill-color: transparent;
+      background-clip: text;
+      margin-bottom: 1rem;
+    }
+
+    @media (min-width: 480px) {
+      .rsvp-title {
+        font-size: 2.25rem;
+      }
+    }
+
+    @media (min-width: 768px) {
+      .rsvp-title {
+        font-size: 2.5rem;
+      }
+    }
+
+    .rsvp-text {
+      font-size: 0.95rem;
+      color: var(--cream);
+      margin-bottom: 1.5rem;
+      opacity: 0.95;
+      font-style: italic;
+    }
+
+    @media (min-width: 768px) {
+      .rsvp-text {
+        font-size: 1rem;
+      }
+    }
+
+    .contact-info {
+      margin-top: 1.5rem;
+      padding: 1.25rem;
+      background: rgba(26, 34, 56, 0.7);
+      border-radius: 8px;
+      border: 1px dashed var(--gold);
+      backdrop-filter: blur(5px);
+    }
+
+    @media (min-width: 768px) {
+      .contact-info {
+        padding: 1.5rem;
+      }
+    }
+
+    .contact-item {
+      font-size: 0.95rem;
+      color: var(--cream);
+      margin-bottom: 0.8rem;
+    }
+
+    @media (min-width: 768px) {
+      .contact-item {
+        font-size: 1rem;
+      }
+    }
+
+    .contact-item:last-child {
+      margin-bottom: 0;
+    }
+
+    .contact-label {
+      color: var(--gold);
+      font-weight: 600;
+    }
+
+    .contact-link {
+      color: var(--light-gold);
+      text-decoration: none;
+      transition: all 0.3s ease;
+      border-bottom: 1px solid transparent;
+    }
+
+    .contact-link:active {
+      color: var(--gold);
+    }
+
+    @media (min-width: 768px) {
+      .contact-link:hover {
+        color: var(--gold);
+        border-bottom-color: var(--gold);
+      }
+    }
+
+    /* Buttons with enhanced mobile interaction */
+    .button-group {
+      display: flex;
+      flex-direction: column;
+      gap: 1rem;
+      margin-top: 2rem;
+    }
+
+    @media (min-width: 480px) {
+      .button-group {
+        flex-direction: row;
+        flex-wrap: wrap;
+        justify-content: center;
+      }
+    }
+
+    .btn {
+      display: inline-block;
+      padding: 1rem 2rem;
+      font-family: 'Cinzel', serif;
+      font-size: 0.8rem;
+      letter-spacing: 0.15em;
+      text-transform: uppercase;
+      text-decoration: none;
+      border-radius: 30px;
+      transition: all 0.3s ease;
+      font-weight: 600;
+      border: 2px solid var(--gold);
+      width: 100%;
+      text-align: center;
+      position: relative;
+      overflow: hidden;
+    }
+
+    @media (min-width: 480px) {
+      .btn {
+        width: auto;
+        padding: 1rem 2.2rem;
+      }
+    }
+
+    @media (min-width: 768px) {
+      .btn {
+        font-size: 0.85rem;
+        padding: 1rem 2.5rem;
+      }
+    }
+
+    /* Ripple effect for mobile touch */
+    .btn::after {
+      content: '';
+      position: absolute;
+      top: 50%;
+      left: 50%;
+      width: 0;
+      height: 0;
+      border-radius: 50%;
+      background: rgba(255, 255, 255, 0.3);
+      transform: translate(-50%, -50%);
+      transition: width 0.6s, height 0.6s;
+    }
+
+    .btn:active::after {
+      width: 300px;
+      height: 300px;
+    }
+
+    .btn-primary {
+      background: linear-gradient(135deg, var(--gold), var(--bronze));
+      color: var(--navy-blue);
+      box-shadow: 0 10px 30px rgba(212, 175, 55, 0.3);
+    }
+
+    .btn-primary:active {
+      transform: scale(0.95);
+      box-shadow: 0 5px 15px rgba(212, 175, 55, 0.4);
+    }
+
+    @media (min-width: 768px) {
+      .btn-primary:hover {
+        transform: translateY(-2px);
+        box-shadow: 0 15px 40px rgba(212, 175, 55, 0.4);
+      }
+    }
+
+    .btn-secondary {
+      background: rgba(26, 34, 56, 0.7);
+      color: var(--gold);
+      backdrop-filter: blur(5px);
+    }
+
+    .btn-secondary:active {
+      transform: scale(0.95);
+      background: rgba(212, 175, 55, 0.2);
+    }
+
+    @media (min-width: 768px) {
+      .btn-secondary:hover {
+        background: rgba(212, 175, 55, 0.2);
+        transform: translateY(-2px);
+        box-shadow: 0 10px 30px rgba(212, 175, 55, 0.2);
+        border-color: var(--light-gold);
+      }
+    }
+
+    /* Footer */
+    .footer-blessing {
+      text-align: center;
+      margin-top: 2.5rem;
+      padding-top: 2rem;
+      border-top: 1px solid rgba(212, 175, 55, 0.3);
+      animation: fadeIn 1s ease-out 2.8s both;
+    }
+
+    @media (min-width: 768px) {
+      .footer-blessing {
+        margin-top: 3rem;
+      }
+    }
+
+    .blessing-text {
+      font-family: 'Cormorant Garamond', serif;
+      font-size: 1.05rem;
+      color: var(--cream);
+      font-style: italic;
+      opacity: 0.9;
+      margin-bottom: 1rem;
+      line-height: 1.8;
+    }
+
+    @media (min-width: 768px) {
+      .blessing-text {
+        font-size: 1.2rem;
+      }
+    }
+
+    .couple-names {
+      font-family: 'Great Vibes', cursive;
+      font-size: 1.75rem;
+      background: linear-gradient(135deg, var(--gold), var(--light-gold));
+      -webkit-background-clip: text;
+      -webkit-text-fill-color: transparent;
+      background-clip: text;
+    }
+
+    @media (min-width: 768px) {
+      .couple-names {
+        font-size: 2rem;
+      }
+    }
+
+    /* Smooth scroll indicator (mobile) */
+    @media (max-width: 767px) {
+      .scroll-indicator {
+        position: fixed;
+        bottom: 20px;
+        left: 50%;
+        transform: translateX(-50%);
+        color: var(--gold);
+        font-size: 2rem;
+        animation: bounce 2s ease-in-out infinite;
+        z-index: 10;
+        opacity: 0.7;
+        pointer-events: none;
+      }
+
+      @keyframes bounce {
+        0%, 100% {
+          transform: translateX(-50%) translateY(0);
+        }
+        50% {
+          transform: translateX(-50%) translateY(10px);
+        }
+      }
+
+      /* Hide after scrolling */
+      body.scrolled .scroll-indicator {
+        opacity: 0;
+        transition: opacity 0.5s;
+      }
+    }
+  </style>
+</head>
+<body>
+  <div class="invitation-card">
+    <div class="border-frame">
+      <!-- Header Section with Background -->
+      <div class="header-section">
+        <!-- Om symbol -->
+        <div class="om-symbol">ॐ</div>
+
+        <!-- Venue -->
+        <div class="venue-section">
+          <div class="venue-label">|| श्री गणेशाय नमः ||</div>
+          <div class="venue-address">
+            विघ्न हरण मंगल करण श्री गणपति महाराज ।<br />
+            प्रथम निमंत्रण आपको पूरण कीजो काज ।।
+          </div>
+        </div>
+
+        <!-- Invitation header -->
+        <div class="invitation-header">
+          <p class="invitation-text">Together with our Friends & Families</p>
+          <p class="invitation-message">We invite you to join our wedding</p>
+        </div>
+
+        <!-- Names -->
+        <div class="names-section">
+          <div class="bride-groom-name">Pawan Arora</div>
+          <span class="ampersand">&</span>
+          <div class="bride-groom-name">Aarti Sharma</div>
+        </div>
+
+        <!-- Decorative divider -->
+        <div class="decorative-divider">
+          <div class="divider-line"></div>
+          <span class="divider-ornament">✦</span>
+          <div class="divider-line"></div>
+        </div>
+
+        <!-- Request section -->
+        <div class="request-section">
+          <p class="request-text">
+            Requesting your warm presence at the<br/>
+            wedding of our Daughter/Son
+          </p>
+        </div>
+      </div>
+
+      <!-- EVENTS SECTION - Parent div with background -->
+      <div class="events-section">
+        <div class="section-header">
+          <p class="section-label">Celebrations</p>
+          <h2 class="section-title">Wedding Events</h2>
+          <div class="section-divider"><span>✧</span></div>
+        </div>
+
+        <div class="event-details">
+          <!-- Sagai -->
+          <div class="event-item">
+            <span class="event-tag">Sagai</span>
+            <h3 class="event-name">Engagement Ceremony</h3>
+            <p class="event-date">Saturday · 8 March 2026</p>
+            <p class="event-description">
+              The official engagement ceremony marking the beginning of our wedding celebrations
+              with family blessings and traditions.
+            </p>
+            <p class="event-location">
+              <span class="location-label">Venue:</span> Grand Amara Banquets - Group Gurmeet<br/>
+              CBD Ground, Opposite Unity One Mall, Vishwas Nagar Extension, Shahdara, Delhi - 110032
+            </p>
+          </div>
+
+          <!-- Haldi -->
+          <div class="event-item">
+            <span class="event-tag">Haldi & Celebrations</span>
+            <h3 class="event-name">Haldi, Path, Gadi, Gadoli & DJ</h3>
+            <p class="event-date">Monday · 10 March 2026</p>
+            <p class="event-description">
+              A day filled with traditional ceremonies, vibrant haldi celebrations, sacred prayers,
+              and joyous dancing to mark the pre-wedding festivities.
+            </p>
+            <p class="event-location">
+              <span class="location-label">Venue:</span> At Home
+            </p>
+          </div>
+
+          <!-- Sehrabandi -->
+          <div class="event-item">
+            <span class="event-tag">Sehrabandi</span>
+            <h3 class="event-name">Sehrabandi Ceremony</h3>
+            <p class="event-date">Tuesday · 11 March 2026 · 3:00 PM</p>
+            <p class="event-description">
+              A special pre-wedding ritual where the groom is adorned with the traditional sehra
+              before departing for the wedding venue.
+            </p>
+            <p class="event-location">
+              <span class="location-label">Venue:</span> At Home
+            </p>
+          </div>
+
+          <!-- Wedding -->
+          <div class="event-item">
+            <span class="event-tag">Wedding</span>
+            <h3 class="event-name">The Wedding</h3>
+            <p class="event-date">Tuesday · 11 March 2026</p>
+            <p class="event-description">
+              The main wedding ceremony where Pawan and Aarti unite in marriage,
+              surrounded by family, friends, and blessings.
+            </p>
+            <p class="event-location">
+              <span class="location-label">Venue:</span> Ambria Pushpanjali<br/>
+              F-20, Dwarka Link Rd, Samalka, New Delhi, Delhi - 110061
+            </p>
+          </div>
+        </div>
+      </div>
+
+      <!-- LOCATION SECTION - Parent div with background -->
+      <div class="location-section">
+        <div class="section-header">
+          <p class="section-label">Locations</p>
+          <h2 class="section-title">How to Reach</h2>
+          <div class="section-divider"><span>✧</span></div>
+        </div>
+
+        <!-- Sagai Venue -->
+        <div class="venue-group">
+          <h3 class="venue-group-title">Sagai Venue</h3>
+          <div class="location-grid">
+            <div class="location-card">
+              <h3>Grand Amara Banquets</h3>
+              <p>
+                Group Gurmeet<br />
+                CBD Ground, Opposite Unity One Mall<br />
+                Vishwas Nagar Extension, Shahdara<br />
+                Delhi - 110032
+              </p>
+
+              <p style="margin-top: 1.5rem;">
+                <a
+                  href="https://maps.app.goo.gl/idTi5HumoQHEAWuJ9"
+                  target="_blank"
+                  rel="noreferrer"
+                  class="btn btn-primary"
+                >
+                  Open in Google Maps →
+                </a>
+              </p>
+            </div>
+
+            <div class="map-frame" aria-label="Sagai venue location on map">
+              <iframe
+                src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3500.0!2d77.2957!3d28.6953!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x390cfb57b5f5f5f5%3A0x5f5f5f5f5f5f5f5f!2sGrand%20Amara%20Banquets!5e0!3m2!1sen!2sin!4v1738761300000!5m2!1sen!2sin"
+                loading="lazy"
+                referrerpolicy="no-referrer-when-downgrade"
+                title="Sagai venue location map"
+              ></iframe>
+            </div>
+          </div>
+        </div>
+
+        <!-- Wedding Venue -->
+        <div class="venue-group">
+          <h3 class="venue-group-title">Wedding Venue</h3>
+          <div class="location-grid">
+            <div class="location-card">
+              <h3>Ambria Pushpanjali</h3>
+              <p>
+                F-20, Dwarka Link Rd, Samalka<br />
+                New Delhi, Delhi - 110061
+              </p>
+
+              <p style="margin-top: 1.5rem;">
+                <a
+                  href="https://maps.app.goo.gl/XoT3FZ5qPkFq1vQa6"
+                  target="_blank"
+                  rel="noreferrer"
+                  class="btn btn-primary"
+                >
+                  Open in Google Maps →
+                </a>
+              </p>
+            </div>
+
+            <div class="map-frame" aria-label="Wedding venue location on map">
+              <iframe
+                src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d14040.92!2d77.0719195!3d28.5424188!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x390d200f2c5154e5%3A0x2f7c135dd54b6e62!2sAmbria%20Pushpanjali!5e0!3m2!1sen!2sin!4v1738761200000!5m2!1sen!2sin"
+                loading="lazy"
+                referrerpolicy="no-referrer-when-downgrade"
+                title="Wedding venue location map"
+              ></iframe>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- RSVP SECTION - Parent div with background -->
+      <div class="rsvp-section">
+        <div class="rsvp-content">
+          <h2 class="rsvp-title">Can't Wait to Celebrate!</h2>
+          <p class="rsvp-text">Just a ping away for any queries</p>
+
+          <div class="button-group">
+            <a href="https://maps.app.goo.gl/XoT3FZ5qPkFq1vQa6" target="_blank" class="btn btn-primary">
+              See Wedding Venue
+            </a>
+            <a href="https://wa.me/917827613814?text=Hi%20Pawan%20%26%20Aarti,%20we%27d%20love%20to%20save%20the%20date%20for%20your%20wedding!" target="_blank" class="btn btn-secondary">
+              Save The Date
+            </a>
+          </div>
+
+          <div class="contact-info">
+            <div class="contact-item">
+              <span class="contact-label">Contact:</span> 
+              <a href="tel:+917827613814" class="contact-link">+91 78276 13814</a>
+            </div>
+            <div class="contact-item">
+              <span class="contact-label">WhatsApp:</span> 
+              <a href="https://wa.me/917827613814" target="_blank" class="contact-link">Message us</a>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- Footer blessing -->
+      <div class="footer-blessing">
+        <p class="blessing-text">
+          हल्दी है चंदन है रिश्तों का बंधन है ।<br/>
+          पुरा परिवार सहित आपका हार्दिक अभिनंदन है ।।
+        </p>
+        <div class="couple-names">Pawan & Aarti</div>
+      </div>
+    </div>
+  </div>
+
+  <script>
+    // Detect scroll for hiding scroll indicator
+    let scrolled = false;
+    window.addEventListener('scroll', function() {
+      if (!scrolled && window.scrollY > 100) {
+        scrolled = true;
+        document.body.classList.add('scrolled');
+      }
+    });
+
+    // Add ripple effect to buttons on touch
+    document.querySelectorAll('.btn').forEach(button => {
+      button.addEventListener('click', function(e) {
+        const ripple = document.createElement('span');
+        ripple.style.cssText = `
+          position: absolute;
+          border-radius: 50%;
+          background: rgba(255, 255, 255, 0.6);
+          width: 100px;
+          height: 100px;
+          margin-top: -50px;
+          margin-left: -50px;
+          animation: ripple 0.6s;
+          pointer-events: none;
+        `;
+        ripple.style.left = e.clientX - button.offsetLeft + 'px';
+        ripple.style.top = e.clientY - button.offsetTop + 'px';
+        button.appendChild(ripple);
+        
+        setTimeout(() => ripple.remove(), 600);
+      });
+    });
+  </script>
+</body>
+</html>
